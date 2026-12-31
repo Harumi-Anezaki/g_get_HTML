@@ -4,6 +4,14 @@
 
 A Tampermonkey userscript that gradually scrolls a page to trigger lazy-loaded elements and automatically copies the full HTML to the clipboard.
 
+<!-- readme-demo:demo:start -->
+
+![Scrolling a sample page to load everything, then showing and copying its full HTML](docs/images/demo.gif)
+
+*Recorded on a sample page.*
+
+<!-- readme-demo:demo:end -->
+
 ## Features
 - One-click launch from the Tampermonkey menu
 - Scrolls down by 800px every 1 second until the scroll position remains unchanged 5 times in a row

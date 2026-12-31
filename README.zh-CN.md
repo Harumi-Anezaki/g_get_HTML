@@ -4,6 +4,14 @@
 
 一个 Tampermonkey 用户脚本，可逐步向下滚动页面以触发延迟加载元素，并在完成后自动将完整 HTML 复制到剪贴板。
 
+<!-- readme-demo:demo:start -->
+
+![滚动示例页面加载全部内容后，显示并复制完整 HTML](docs/images/demo.gif)
+
+*在示例页面上录制。*
+
+<!-- readme-demo:demo:end -->
+
 ## 主要功能
 - 通过 Tampermonkey 菜单一键启动
 - 每次向下滚动 800px、间隔 1 秒，直到连续 5 次滚动位置不再变化

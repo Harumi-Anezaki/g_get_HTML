@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><title>見本の読みもの</title>
+<style>
+body{margin:0;padding:0 0 40px;font:16px/1.7 system-ui,sans-serif;background:#f8fafc;color:#1e293b}
+header{padding:28px 60px;background:#0f766e;color:#fff}
+h1{margin:0;font-size:24px}
+article{margin:24px 60px;height:310px;box-sizing:border-box;padding:24px 30px;background:#fff;border-radius:14px;box-shadow:0 2px 10px #0001}
+article h2{margin:0 0 10px;font-size:20px}
+.wait{color:#94a3b8}
+.done{color:#0f766e;font-weight:bold}
+</style>
+<header><h1>見本の読みもの</h1><div>下へ進むと、記事が後から読み込まれます</div></header>
+<main></main>
+<script>
+const main = document.querySelector('main');
+for (let i = 1; i <= 6; i++) {
+  main.insertAdjacentHTML('beforeend', `<article><h2>見本の記事 ${i}</h2><p class="wait">読み込み待ち…</p></article>`);
+}
+const seen = new IntersectionObserver(list => list.forEach(e => {
+  if (!e.isIntersecting) return;
+  seen.unobserve(e.target);
+  setTimeout(() => {
+    const p = e.target.querySelector('p');
+    p.className = 'done';
+    p.textContent = '読み込みました。これは表示の後から追加される見本の文章です。';
+  }, 250);
+}));
+document.querySelectorAll('article').forEach(a => seen.observe(a));
+</script>
+</html>

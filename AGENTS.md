@@ -17,6 +17,8 @@ g_get_HTML/
 └─ docs/
    ├─ SPEC.md        # 機能・操作仕様
    ├─ DECISIONS.md   # 設計判断・Non-Goals・技術負債バックログ
+   ├─ demo/          # README のデモ録画の手順と見本のページ
+   ├─ images/        # README に載せる録画（demo.gif）
    └─ VERIFY.md      # 変更後の動作確認・検査手順
 ```
 
