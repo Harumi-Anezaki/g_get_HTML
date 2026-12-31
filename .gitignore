@@ -1,0 +1,13 @@
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & temporary files
+*.log
+tmp/
+*.tmp
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
